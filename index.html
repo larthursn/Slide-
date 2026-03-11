@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS - Estratégia e Tecnologia nos RH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* 1. CONFIGURAÇÕES BASE - PADRÃO EXECUTIVO */
+        * { box-sizing: border-box; }
+        body {
+            background-color: #f1f5f9;
+            display: grid;
+            gap: 30px;
+            grid-template-columns: 1fr;
+            margin: 0;
+            padding: 50px 0;
+            place-items: center;
+            font-family: 'Public Sans', sans-serif;
+            color: #0f172a;
+        }
+
+        .slide-container {
+            background: #ffffff;
+            border-radius: 4px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            height: 720px;
+            overflow: hidden;
+            padding: 60px 80px;
+            position: relative;
+            width: 1280px;
+        }
+
+        /* ELEMENTOS DECORATIVOS PROFISSIONAIS */
+        .slide-container::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #0f172a 0%, #3b82f6 100%);
+        }
+
+        /* 2. TIPOGRAFIA REFINADA */
+        h1, h2, h3 { margin: 0; font-weight: 700; }
+        
+        .slide-title {
+            font-size: 36px;
+            color: #0f172a;
+            margin-bottom: 45px;
+            letter-spacing: -0.5px;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: 68px; color: #0f172a; }
+        h3 { font-size: 24px; color: #334155; margin-bottom: 12px; }
+        p, li { font-size: 19px; color: #475569; line-height: 1.5; }
+
+        .content-area {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: flex-start;
+            width: 100%;
+        }
+
+        /* 3. LAYOUTS DE CONSULTORIA */
+        .title-slide-content { text-align: left; border-left: 12px solid #0f172a; padding-left: 40px; margin-top: 100px; }
+        .subtitle { font-size: 26px; color: #64748b; margin-top: 15px; font-weight: 300; }
+        
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; width: 100%; }
+        
+        .image-container { border-radius: 2px; overflow: hidden; height: 380px; border: 1px solid #e2e8f0; }
+        .image-container img { width: 100%; height: 100%; object-fit: cover; }
+
+        .tiled-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; width: 100%; }
+        .tile-pro { 
+            background: #f8fafc; 
+            padding: 30px; 
+            border-top: 4px solid #3b82f6;
+            height: 100%;
+        }
+        .tile-pro i { font-size: 32px; color: #3b82f6; margin-bottom: 20px; }
+
+        .metric-box { text-align: center; padding: 40px; background: #0f172a; color: white; border-radius: 4px; }
+        .metric-value { font-size: 80px; font-weight: 700; color: #3b82f6; display: block; }
+
+        /* TABELA COMPARATIVA */
+        .table-pro { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .table-pro th { background: #f1f5f9; text-align: left; padding: 18px; font-size: 18px; border-bottom: 2px solid #cbd5e1; }
+        .table-pro td { padding: 18px; border-bottom: 1px solid #e2e8f0; font-size: 17px; }
+        .table-pro tr:hover { background: #f8fafc; }
+
+        /* LAYOUT DE IMAGEM TOTAL */
+        .slide-container.bleed-image-layout { 
+            display: grid; 
+            grid-template-columns: repeat(2, minmax(0, 1fr)); 
+            padding: 0; 
+            align-items: start; 
+        }
+        .bleed-text-container { padding: 80px 60px; display: flex; flex-direction: column; justify-content: center; }
+        .bleed-image-side { height: 720px; width: 100%; object-fit: cover; }
+
+        /* EMBLEMA DE STATUS */
+        .badge { display: inline-block; padding: 6px 12px; background: #dcfce7; color: #166534; font-size: 14px; font-weight: 700; border-radius: 20px; margin-bottom: 15px; }
+
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Slide de Título -->
+<div class="slide-container" id="slide1">
+    <div class="title-slide-content">
+        <div class="badge">APRESENTAÇÃO SENAC</div>
+        <h1>Ecossistema ATS</h1>
+        <p class="subtitle">A Automação como Vetor Estratégico no Recrutamento Moderno</p>
+        <div style="margin-top: 80px; color: #94a3b8; font-size: 16px; letter-spacing: 1px;">
+            <strong>GRUPO:</strong> Vinícius • Kauã • Julia • Bianca • Adilson • Luiz
+        </div>
+    </div>
+</div>
+
+<!-- Slide 2: Introdução e Conceito (Fala 1) -->
+<div class="slide-container" id="slide2">
+    <h2 class="slide-title">ATS: Centralização e Automação de Processos</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <h3>Definição e Mercado</h3>
+                <p>O <strong>Applicant Tracking System (ATS)</strong> é um software de gestão de talentos que centraliza o ciclo completo de recrutamento.</p>
+                <p>No cenário atual, a plataforma <strong>Gupy</strong> consolidou-se como o principal benchmark, permitindo que as empresas automatizem desde a triagem até à contratação final.</p>
+                <p style="margin-top: 20px; font-weight: 600; color: #0f172a;">Objetivo: Transformar os RH numa área baseada em dados (data-driven).</p>
+            </div>
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Painel de Recrutamento Profissional">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Funcionalidades (Fala 2) -->
+<div class="slide-container" id="slide3">
+    <h2 class="slide-title">Arquitetura de Funcionalidades do ATS</h2>
+    <div class="content-area">
+        <div class="tiled-grid">
+            <div class="tile-pro">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3>Omnicanalidade</h3>
+                <p>Publicação simultânea em múltiplos portais de emprego e redes sociais, ampliando o alcance da marca empregadora.</p>
+            </div>
+            <div class="tile-pro">
+                <i class="fa-solid fa-robot"></i>
+                <h3>Inteligência Artificial</h3>
+                <p>Algoritmos que cruzam dados do currículo com os requisitos da vaga, gerando um ranking de aderência.</p>
+            </div>
+            <div class="tile-pro">
+                <i class="fa-solid fa-vial-circle-check"></i>
+                <h3>Testes Preditivos</h3>
+                <p>Aplicação automatizada de avaliações de lógica, cultura e perfil comportamental antes da entrevista.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 4: Quem Utiliza (Fala 3) -->
+<div class="slide-container" id="slide4">
+    <h2 class="slide-title">Adoção de Mercado e Público-Alvo</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p>A tecnologia ATS é indispensável para organizações que lidam com <strong>alto volume de candidaturas</strong> e procuram precisão na seleção.</p>
+                <ul style="list-style: none; padding: 0; margin-top: 30px;">
+                    <li style="margin-bottom: 20px;"><i class="fa-solid fa-building" style="color: #3b82f6; margin-right: 15px;"></i> <strong>Bens de Consumo:</strong> Ex: Ambev</li>
+                    <li style="margin-bottom: 20px;"><i class="fa-solid fa-landmark" style="color: #3b82f6; margin-right: 15px;"></i> <strong>Setor Financeiro:</strong> Ex: Itaú</li>
+                    <li style="margin-bottom: 20px;"><i class="fa-solid fa-cart-shopping" style="color: #3b82f6; margin-right: 15px;"></i> <strong>Retalho Digital:</strong> Ex: Magazine Luiza</li>
+                </ul>
+            </div>
+            <div style="background: #f1f5f9; padding: 40px; border-radius: 2px; text-align: center;">
+                <h3 style="color: #0f172a;">Público Estratégico</h3>
+                <p>Gestores de Talentos, Recrutadores de Tecnologia (Tech Recruiters) e Diretores de Pessoas e Cultura.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: Vantagens (Fala 4) -->
+<div class="slide-container" id="slide5">
+    <h2 class="slide-title">Ganhos de Eficiência e Experiência</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="metric-box">
+                <span class="metric-value">90%</span>
+                <p class="number-label">Redução no tempo de triagem manual</p>
+            </div>
+            <div>
+                <h3>Diferenciais Competitivos</h3>
+                <ul style="padding-left: 20px;">
+                    <li><strong>Escalabilidade:</strong> Capacidade de processar milhares de currículos em frações de segundo.</li>
+                    <li><strong>Candidate Experience:</strong> Feedback automatizado e jornada fluida, reduzindo a ansiedade do candidato.</li>
+                    <li><strong>Análise de Dados:</strong> Geração de KPIs (indicadores) sobre a eficiência de cada fonte de recrutamento.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 6: Substituição de Processos (Fala 5) -->
+<div class="slide-container" id="slide6">
+    <h2 class="slide-title">Transição: Do Analógico ao Digital</h2>
+    <div class="content-area">
+        <table class="table-pro">
+            <thead>
+                <tr>
+                    <th>Processo Tradicional</th>
+                    <th>Substituição por ATS</th>
+                    <th>Impacto Direto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Currículos em papel/e-mail</td>
+                    <td>Base de dados centralizada</td>
+                    <td>Segurança e RGPD</td>
+                </tr>
+                <tr>
+                    <td>Folhas de Excel dispersas</td>
+                    <td>Funil de gestão (Pipelines)</td>
+                    <td>Organização Visual</td>
+                </tr>
+                <tr>
+                    <td>Correção manual de testes</td>
+                    <td>Módulos de avaliação online</td>
+                    <td>Precisão e Isenção</td>
+                </tr>
+                <tr>
+                    <td>Agendamento por telefone</td>
+                    <td>Integração com calendários</td>
+                    <td>Agilidade Logística</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Slide 7: Impacto na Carreira (Fala 6) -->
+<div class="slide-container bleed-image-layout" id="slide7">
+    <div class="bleed-text-container">
+        <h2 class="slide-title" style="border: none; padding: 0;">A Evolução do Recrutador</h2>
+        <h3>De Operacional a Estratégico</h3>
+        <p>Com a automação da triagem, o papel do recrutador tradicional foi ressignificado.</p>
+        <p>Este deixa de ser um "leitor de papel" operacional para se focar na <strong>análise de comportamento humano</strong>, cultura organizacional e entrevistas de alta profundidade.</p>
+    </div>
+    <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" alt="Equipa Profissional a Analisar Dados" class="bleed-image-side">
+    </div>
+</div>
+
+<!-- Slide 8: People Analytics (Fala 6 cont.) -->
+<div class="slide-container" id="slide8">
+    <h2 class="slide-title">Novas Fronteiras: People Analytics</h2>
+    <div class="content-area">
+        <div class="two-column" style="align-items: flex-start;">
+            <div class="tile-pro">
+                <h3>Emergência de Profissões</h3>
+                <p>O surgimento do <strong>Analista de People Analytics</strong> marca a união entre os RH e a Ciência de Dados.</p>
+            </div>
+            <div>
+                <h3>O Valor dos Dados</h3>
+                <p>A tecnologia ATS gera um volume massivo de informações que permitem:</p>
+                <ul style="margin-top: 15px;">
+                    <li>Prever o sucesso de um candidato na função.</li>
+                    <li>Reduzir o custo por contratação.</li>
+                    <li>Identificar estrangulamentos no funil de seleção.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 9: Conclusão -->
+<div class="slide-container" id="slide9" style="background: #0f172a; color: white;">
+    <div class="content-area" style="justify-content: center; align-items: center; text-align: center;">
+        <h2 style="color: #3b82f6; font-size: 52px; margin-bottom: 20px;">Conclusão Estratégica</h2>
+        <div style="max-width: 800px;">
+            <p style="color: #cbd5e1; font-size: 24px;">O ATS não é apenas uma ferramenta de TI, mas o motor que permite aos RH focarem-se no que é mais importante: <strong>o Capital Humano.</strong></p>
+        </div>
+        <div style="margin-top: 60px; height: 1px; width: 300px; background: #334155;"></div>
+        <p style="margin-top: 40px; color: #64748b; font-size: 16px;">SENAC | CURSO DE GESTÃO | 2026</p>
+    </div>
+</div>
+
+</body>
+</html>
